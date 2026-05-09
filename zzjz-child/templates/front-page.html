@@ -1,0 +1,274 @@
+<!-- ============================================================
+     ZZJZ HNK FRONT PAGE - HZJZ-LIKE VISUAL LAYOUT (footer unchanged)
+     ============================================================ -->
+<meta name="color-scheme" content="light">
+<!-- wp:template-part {"slug":"header","theme":"zzjz-child","tagName":"header"} /-->
+<!-- wp:group {"tagName":"main","anchor":"main-content","className":"zzjz-home-v3","layout":{"type":"constrained","contentSize":"1320px","wideSize":"1320px"}} -->
+<main class="wp-block-group zzjz-home-hzjz" id="main-content">
+
+  <!-- ==========================================================
+       TOP HERO ROW (HZJZ style): slider left + key links panel right
+       ========================================================== -->
+  <!-- wp:columns {"className":"zzjz-hz-hero-wrap","style":{"spacing":{"blockGap":"0"}}} -->
+  <div class="wp-block-columns zzjz-hz-hero-wrap" style="gap:0;">
+
+    <!-- LEFT: main hero slider -->
+    <!-- wp:column {"width":"66.666%","className":"zzjz-hz-hero-main"} -->
+    <div class="wp-block-column zzjz-hz-hero-main" style="flex-basis:66.666%;">
+      <!-- wp:shortcode -->
+      [zzjz_hero_carousel posts="5" post_type="novost" autoplay="true" speed="6000"]
+      <!-- /wp:shortcode -->
+    </div>
+    <!-- /wp:column -->
+
+    <!-- RIGHT: featured quick topics panel -->
+    <!-- wp:column {"width":"33.333%","className":"zzjz-hz-hero-side"} -->
+    <div class="wp-block-column zzjz-hz-hero-side" style="flex-basis:33.333%;">
+      <div class="zzjz-hz-side-panel">
+        <ul class="zzjz-hz-side-links">
+          <li><a href="/pitajte-nas">Pitajte nas - upiti gradjana</a></li>
+          <li><a href="/rezultati-analiza">Rezultati analiza - upute i pristup</a></li>
+          <li><a href="/sanitarne-iskaznice">Izdavanje sanitarnih iskaznica</a></li>
+          <li><a href="/cijepljenje">Cijepljenje - preporuke i informacije</a></li>
+          <li><a href="/zarazne-bolesti">Sve o zaraznim bolestima</a></li>
+        </ul>
+      </div>
+    </div>
+    <!-- /wp:column -->
+
+  </div>
+  <!-- /wp:columns -->
+
+
+  <!-- ==========================================================
+       AKTUALNOSTI SECTION (light panel + tabs + tiles)
+       ========================================================== -->
+  <!-- wp:group {"className":"zzjz-hz-section zzjz-hz-aktualnosti"} -->
+  <div class="wp-block-group zzjz-hz-section zzjz-hz-aktualnosti">
+
+    <div class="zzjz-hz-section-head">
+      <h2>Aktualnosti</h2>
+    </div>
+
+    <!-- News text cards row (dynamic) -->
+    <!-- wp:query {"query":{"perPage":8,"postType":"novost","order":"desc","orderBy":"date","sticky":"exclude"},"inherit":false,"displayLayout":{"type":"flex","columns":4},"className":"zzjz-hz-news-list zzjz-home-card-grid"} -->
+    <div class="wp-block-query zzjz-hz-news-list zzjz-home-card-grid">
+
+      <!-- wp:post-template -->
+      <!-- wp:group {"className":"zzjz-home-card zzjz-home-card--novost"} -->
+      <div class="wp-block-group zzjz-home-card zzjz-home-card--novost">
+
+        <!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/9"} /-->
+
+        <!-- wp:group {"className":"zzjz-home-card__body","layout":{"type":"default"}} -->
+        <div class="wp-block-group zzjz-home-card__body">
+
+          <!-- wp:post-date {"className":"zzjz-home-card__date"} /-->
+
+          <!-- wp:post-title {"level":3,"isLink":true,"className":"zzjz-home-card__title"} /-->
+
+          <!-- wp:post-excerpt {"excerptLength":18,"moreText":"Procitaj vise ->","className":"zzjz-home-card__excerpt"} /-->
+
+        </div>
+        <!-- /wp:group -->
+
+      </div>
+      <!-- /wp:group -->
+      <!-- /wp:post-template -->
+
+      <!-- wp:query-no-results -->
+      <p>Trenutno nema objavljenih novosti.</p>
+      <!-- /wp:query-no-results -->
+    </div>
+    <!-- /wp:query -->
+
+    <div class="zzjz-hz-section-cta">
+      <a class="zzjz-hz-btn" href="/novosti">Vidi vise</a>
+    </div>
+  </div>
+  <!-- /wp:group -->
+
+  <!-- ==========================================================
+       ODLUKE I KONKURSI (split by vrsta)
+       ========================================================== -->
+  <!-- wp:group {"className":"zzjz-hz-section zzjz-hz-odluke"} -->
+  <div class="wp-block-group zzjz-hz-section zzjz-hz-odluke">
+
+    <div class="zzjz-hz-section-head">
+      <h2>Odluke i konkursi</h2>
+    </div>
+
+    <!-- wp:group {"className":"zzjz-hz-subsection"} -->
+    <div class="wp-block-group zzjz-hz-subsection">
+      <div class="zzjz-hz-section-head">
+        <h3>Odluke</h3>
+      </div>
+
+      <!-- wp:shortcode -->
+      [zzjz_konkurs_grid terms="odluka,odluke" posts="4" columns="4" empty="Trenutno nema objavljenih odluka."]
+      <!-- /wp:shortcode -->
+
+      <div class="zzjz-hz-section-cta">
+        <!-- wp:shortcode -->[zzjz_archive_link type="konkurs" term="odluka" label="Sve odluke"]<!-- /wp:shortcode -->
+      </div>
+    </div>
+    <!-- /wp:group -->
+
+    <!-- wp:group {"className":"zzjz-hz-subsection"} -->
+    <div class="wp-block-group zzjz-hz-subsection">
+      <div class="zzjz-hz-section-head">
+        <h3>Konkursi</h3>
+      </div>
+
+      <!-- wp:shortcode -->
+      [zzjz_konkurs_grid terms="konkurs,konkursi" posts="4" columns="4" empty="Trenutno nema objavljenih konkursa."]
+      <!-- /wp:shortcode -->
+
+      <div class="zzjz-hz-section-cta">
+        <!-- wp:shortcode -->[zzjz_archive_link type="konkurs" term="konkurs" label="Svi konkursi"]<!-- /wp:shortcode -->
+      </div>
+    </div>
+    <!-- /wp:group -->
+
+  </div>
+  <!-- /wp:group -->
+
+  <!-- ==========================================================
+       DJELATNOSTI (large light-blue multi-column directory block)
+       ========================================================== -->
+  <!-- wp:group {"className":"zzjz-hz-section zzjz-hz-djelatnosti"} -->
+  <div class="wp-block-group zzjz-hz-section zzjz-hz-djelatnosti">
+
+    <div class="zzjz-hz-subhead"><h2>Djelatnosti</h2></div>
+
+    <div class="zzjz-hz-services-grid">
+
+      <div class="zzjz-hz-service-col">
+        <div class="zzjz-hz-service-box">
+          <h3>Sluzba za zdravstvenu ekologiju</h3>
+          <ul>
+            <li><a href="/organizacija/zdravstvena-ekologija">Higijenski minimum</a></li>
+            <li><a href="/organizacija/zdravstvena-ekologija">Analize i certifikacija</a></li>
+            <li><a href="/organizacija/zdravstvena-ekologija">Projekti</a></li>
+            <li><a href="/organizacija/zdravstvena-ekologija">Kontakti</a></li>
+          </ul>
+        </div>
+
+        <div class="zzjz-hz-service-box">
+          <h3>Sluzba za javno zdravstvo</h3>
+          <ul>
+            <li><a href="/organizacija/javno-zdravstvo">Programi prevencije</a></li>
+            <li><a href="/organizacija/javno-zdravstvo">Registri i statistika</a></li>
+            <li><a href="/organizacija/javno-zdravstvo">Zdravstvena zastita</a></li>
+            <li><a href="/organizacija/javno-zdravstvo">Projekti</a></li>
+          </ul>
+        </div>
+
+        <div class="zzjz-hz-service-box">
+          <h3>Sluzba za mentalno zdravlje</h3>
+          <ul>
+            <li><a href="/mentalno-zdravlje">Pracenje pokazatelja</a></li>
+            <li><a href="/savjetovalista/mentalno-zdravlje">Savjetovaliste</a></li>
+            <li><a href="/mentalno-zdravlje">Projekti</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="zzjz-hz-service-col">
+        <div class="zzjz-hz-service-box">
+          <h3>Sluzba za mikrobiologiju</h3>
+          <ul>
+            <li><a href="/organizacija/mikrobiologija">Mikrobioloske pretrage</a></li>
+            <li><a href="/organizacija/mikrobiologija">Katalog usluga</a></li>
+            <li><a href="/organizacija/mikrobiologija">Prijem uzoraka</a></li>
+            <li><a href="/organizacija/mikrobiologija">Odjeli i kontakti</a></li>
+          </ul>
+        </div>
+
+        <div class="zzjz-hz-service-box">
+          <h3>Sluzba za promociju zdravlja</h3>
+          <ul>
+            <li><a href="/savjetovalista">Savjetovalista</a></li>
+            <li><a href="/organizacija/promocija-zdravlja">Programi</a></li>
+            <li><a href="/organizacija/promocija-zdravlja">Aktivnosti</a></li>
+          </ul>
+        </div>
+
+        <div class="zzjz-hz-service-box">
+          <h3>Pravne i opce informacije</h3>
+          <ul>
+            <li><a href="/dokumenti">Dokumenti</a></li>
+            <li><a href="/odluka">Oglasi i odluke</a></li>
+            <li><a href="/kontakt">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="zzjz-hz-service-col">
+        <div class="zzjz-hz-service-box">
+          <h3>Sluzba za epidemiologiju i prevenciju</h3>
+          <ul>
+            <li><a href="/cijepljenje">Program cijepljenja</a></li>
+            <li><a href="/zarazne-bolesti">Zarazne bolesti</a></li>
+            <li><a href="/epidemiologija">Pracenje i izvjestaji</a></li>
+          </ul>
+        </div>
+
+        <div class="zzjz-hz-service-box">
+          <h3>Skolska i adolescentna medicina</h3>
+          <ul>
+            <li><a href="/zdravlje-djece-i-mladih">Pracenje zdravlja djece</a></li>
+            <li><a href="/zdravlje-djece-i-mladih">Preventivne aktivnosti</a></li>
+            <li><a href="/zdravlje-djece-i-mladih">Savjetovanje</a></li>
+          </ul>
+        </div>
+
+        <div class="zzjz-hz-service-box">
+          <h3>Medicina rada i sporta</h3>
+          <ul>
+            <li><a href="/usluge">Usluge</a></li>
+            <li><a href="/dokumenti">Dokumenti</a></li>
+            <li><a href="/kontakt">Kontakti</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="zzjz-hz-service-col">
+        <div class="zzjz-hz-service-box">
+          <h3>Sluzba za epidemiologiju zaraznih bolesti</h3>
+          <ul>
+            <li><a href="/zarazne-bolesti">Pracenje zaraznih bolesti</a></li>
+            <li><a href="/cijepljenje">Program cijepljenja</a></li>
+            <li><a href="/sanitarne-iskaznice">Sanitarne iskaznice</a></li>
+          </ul>
+        </div>
+
+        <div class="zzjz-hz-service-box">
+          <h3>Medicinska informatika i biostatistika</h3>
+          <ul>
+            <li><a href="/zdravstveni-podaci">Biostatistika</a></li>
+            <li><a href="/zdravstveni-podaci">Metodoloska podrska</a></li>
+            <li><a href="/zdravstveni-podaci">Edukacija</a></li>
+          </ul>
+        </div>
+
+        <div class="zzjz-hz-service-box">
+          <h3>Toksikologija / specificne djelatnosti</h3>
+          <ul>
+            <li><a href="/usluge">Usluge i djelatnosti</a></li>
+            <li><a href="/dokumenti">Online obrasci</a></li>
+            <li><a href="/kontakt">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+  <!-- /wp:group -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- KEEP EXISTING FOOTER -->
+<!-- wp:template-part {"slug":"footer","tagName":"footer","theme":"zzjz-child"} /-->

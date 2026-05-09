@@ -1,0 +1,63 @@
+<!-- wp:template-part {"slug":"header","theme":"zzjz-child","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","anchor":"main-content","className":"zzjz-archive zzjz-archive--vrsta","layout":{"type":"constrained","contentSize":"1700px","wideSize":"1700px"}} -->
+<main id="main-content" class="wp-block-group zzjz-archive zzjz-archive--vrsta">
+
+	<!-- wp:shortcode -->
+	[zzjz_breadcrumbs]
+	<!-- /wp:shortcode -->
+
+	<!-- wp:group {"className":"zzjz-archive-panel","layout":{"type":"constrained","contentSize":"1400px"}} -->
+	<div class="wp-block-group zzjz-archive-panel">
+
+		<!-- wp:query-title {"type":"archive","showPrefix":false,"className":"zzjz-archive-title"} /-->
+
+		<!-- wp:query {"query":{"perPage":12,"postType":"konkurs","order":"desc","orderBy":"date","inherit":true},"displayLayout":{"type":"flex","columns":3},"className":"zzjz-cards-grid zzjz-archive-cards"} -->
+		<div class="wp-block-query zzjz-cards-grid zzjz-archive-cards">
+
+			<!-- wp:post-template -->
+			<!-- wp:group {"tagName":"article","className":"zzjz-card zzjz-card--document"} -->
+			<article class="wp-block-group zzjz-card zzjz-card--document">
+
+				<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/9","className":"zzjz-card__image"} /-->
+
+				<!-- wp:group {"className":"zzjz-card__body"} -->
+				<div class="wp-block-group zzjz-card__body">
+
+					<!-- wp:post-date {"format":"j. F Y.","className":"zzjz-card__date"} /-->
+
+					<!-- wp:post-title {"level":3,"isLink":true,"className":"zzjz-card__title"} /-->
+
+					<!-- wp:shortcode -->
+					[zzjz_pdf label="Otvori dokument"]
+					<!-- /wp:shortcode -->
+
+				</div>
+				<!-- /wp:group -->
+
+			</article>
+			<!-- /wp:group -->
+			<!-- /wp:post-template -->
+
+			<!-- wp:query-no-results -->
+			<p>Trenutno nema objava.</p>
+			<!-- /wp:query-no-results -->
+
+			<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"},"className":"zzjz-pagination"} -->
+			<div class="wp-block-query-pagination zzjz-pagination">
+				<!-- wp:query-pagination-previous {"label":"← Prethodne"} /-->
+				<!-- wp:query-pagination-numbers /-->
+				<!-- wp:query-pagination-next {"label":"Sljedeće →"} /-->
+			</div>
+			<!-- /wp:query-pagination -->
+
+		</div>
+		<!-- /wp:query -->
+
+	</div>
+	<!-- /wp:group -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","theme":"zzjz-child","tagName":"footer"} /-->

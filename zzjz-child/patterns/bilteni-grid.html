@@ -1,0 +1,39 @@
+<!--
+Title: Grid biltena
+Slug: zzjz/bilteni-grid
+Categories: zzjz
+Description: Grid mjesečnih biltena
+-->
+<!-- wp:query {"query":{"perPage":12,"postType":"bilten","order":"desc","orderBy":"date","inherit":false},"displayLayout":{"type":"flex","columns":3},"className":"zzjz-cards-grid zzjz-pattern-grid zzjz-pattern-grid--bilteni"} -->
+<div class="wp-block-query zzjz-cards-grid zzjz-pattern-grid zzjz-pattern-grid--bilteni">
+
+	<!-- wp:post-template -->
+	<!-- wp:group {"tagName":"article","className":"zzjz-card zzjz-card--bilten"} -->
+	<article class="wp-block-group zzjz-card zzjz-card--bilten">
+
+		<!-- wp:group {"className":"zzjz-card__body"} -->
+		<div class="wp-block-group zzjz-card__body">
+
+			<!-- wp:post-date {"format":"j. F Y.","className":"zzjz-card__date"} /-->
+
+			<!-- wp:post-title {"level":3,"isLink":true,"className":"zzjz-card__title"} /-->
+
+			<!-- wp:post-excerpt {"excerptLength":18,"moreText":"Otvori →","className":"zzjz-card__excerpt"} /-->
+
+			<!-- wp:shortcode -->
+			[zzjz_pdf label="Preuzmi bilten"]
+			<!-- /wp:shortcode -->
+
+		</div>
+		<!-- /wp:group -->
+
+	</article>
+	<!-- /wp:group -->
+	<!-- /wp:post-template -->
+
+	<!-- wp:query-no-results -->
+	<p>Trenutno nema objavljenih biltena.</p>
+	<!-- /wp:query-no-results -->
+
+</div>
+<!-- /wp:query -->

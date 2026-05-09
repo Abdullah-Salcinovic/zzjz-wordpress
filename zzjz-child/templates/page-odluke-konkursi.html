@@ -1,0 +1,65 @@
+<!-- wp:template-part {"slug":"header","theme":"zzjz-child","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","anchor":"main-content","className":"zzjz-page zzjz-page--odluke-konkursi","layout":{"type":"constrained","contentSize":"1700px","wideSize":"1700px"}} -->
+<main id="main-content" class="wp-block-group zzjz-page zzjz-page--odluke-konkursi">
+
+	<!-- wp:shortcode -->
+	[zzjz_breadcrumbs]
+	<!-- /wp:shortcode -->
+
+	<!-- wp:group {"className":"zzjz-page__article","layout":{"type":"constrained","contentSize":"1400px"}} -->
+	<div class="wp-block-group zzjz-page__article">
+
+		<!-- wp:post-title {"level":1,"className":"zzjz-page__title"} /-->
+
+		<!-- wp:group {"className":"zzjz-section zzjz-section--konkursi"} -->
+		<section class="wp-block-group zzjz-section zzjz-section--konkursi">
+
+			<!-- wp:group {"className":"zzjz-section__head","layout":{"type":"flex","justifyContent":"space-between","flexWrap":"wrap"}} -->
+			<div class="wp-block-group zzjz-section__head">
+				<!-- wp:heading {"level":2} -->
+				<h2 class="wp-block-heading">Konkursi</h2>
+				<!-- /wp:heading -->
+
+				<!-- wp:shortcode -->
+				[zzjz_archive_link type="konkurs" term="konkurs" label="Svi konkursi →"]
+				<!-- /wp:shortcode -->
+			</div>
+			<!-- /wp:group -->
+
+			<!-- wp:shortcode -->
+			[zzjz_konkurs_grid terms="konkurs,konkursi" posts="8" columns="4" empty="Trenutno nema objavljenih konkursa."]
+			<!-- /wp:shortcode -->
+
+		</section>
+		<!-- /wp:group -->
+
+		<!-- wp:group {"className":"zzjz-section zzjz-section--odluke"} -->
+		<section class="wp-block-group zzjz-section zzjz-section--odluke">
+
+			<!-- wp:group {"className":"zzjz-section__head","layout":{"type":"flex","justifyContent":"space-between","flexWrap":"wrap"}} -->
+			<div class="wp-block-group zzjz-section__head">
+				<!-- wp:heading {"level":2} -->
+				<h2 class="wp-block-heading">Odluke</h2>
+				<!-- /wp:heading -->
+
+				<!-- wp:shortcode -->
+				[zzjz_archive_link type="konkurs" term="odluka" label="Sve odluke →"]
+				<!-- /wp:shortcode -->
+			</div>
+			<!-- /wp:group -->
+
+			<!-- wp:shortcode -->
+			[zzjz_konkurs_grid terms="odluka,odluke" posts="8" columns="4" empty="Trenutno nema objavljenih odluka."]
+			<!-- /wp:shortcode -->
+
+		</section>
+		<!-- /wp:group -->
+
+	</div>
+	<!-- /wp:group -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","theme":"zzjz-child","tagName":"footer"} /-->
